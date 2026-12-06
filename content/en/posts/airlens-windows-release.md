@@ -1,16 +1,14 @@
 ---
 title: "Airlens for Windows: A PC Wi-Fi Analyzer That Actually Reads Wi-Fi 7"
-date: 2026-12-05T09:00:00+09:00
-draft: true
+date: 2026-12-07T05:30:00+09:00
+draft: false
 tags: ["Airlens", "Wi-Fi 7", "802.11be", "MLO", "Windows", "Microsoft Store", "iperf3"]
 description: "After the Android app, Airlens is now on the Microsoft Store for Windows. What it shows, what I ran into building it on Windows, and how the Store submission went."
 ---
 
-> Remove this note and publish once the app passes Microsoft Store certification. Store page: <https://apps.microsoft.com/detail/9P395VQ0R463>
-
 ## Introduction
 
-I released [Airlens](https://play.google.com/store/apps/details?id=app.airlens), a Wi-Fi analyzer for Android, on Google Play at the end of November. But when I am developing and testing access points, my laptop is open far more than my phone. So I built a Windows version under the same name and submitted it to the Microsoft Store today, **free**.
+I released [Airlens](https://play.google.com/store/apps/details?id=app.airlens), a Wi-Fi analyzer for Android, on Google Play at the end of November. But when I am developing and testing access points, my laptop is open far more than my phone. So I built a Windows version under the same name and released it on the Microsoft Store, **free**.
 
 There are plenty of Wi-Fi analyzers for Windows already. Put a Wi-Fi 7 AP in front of most of them, though, and they cannot tell you whether its links are bound by MLO, whether it runs 320 MHz, or whether puncturing is on. All of that is in the beacon; the parsers just do not know the EHT and Multi-Link elements yet. Airlens for Windows was built with that gap as the goal.
 
@@ -63,7 +61,7 @@ It was my first time, and a few things tripped me up. Writing them down for the 
 | Age rating | IARC questionnaire (utility, "No" to everything) → Everyone / 3+. |
 | Store listing | Language entries only appear after the package is uploaded (from the manifest's `Resources`). Screenshots are PNG, 1366×768 or larger. |
 
-Certification usually takes a few hours and at most three business days. This post goes live once it passes.
+I submitted on December 5 and the app was live on December 7, passing certification on the first try.
 
 ## Wrapping up
 

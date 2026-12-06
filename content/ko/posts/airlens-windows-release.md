@@ -1,16 +1,14 @@
 ---
 title: "Airlens for Windows 출시 — Wi-Fi 7을 제대로 읽는 PC용 분석기"
-date: 2026-12-05T09:00:00+09:00
-draft: true
+date: 2026-12-07T05:30:00+09:00
+draft: false
 tags: ["Airlens", "Wi-Fi 7", "802.11be", "MLO", "Windows", "Microsoft Store", "iperf3"]
 description: "안드로이드판에 이어 Windows용 Airlens를 Microsoft Store에 냈다. 무엇을 보여주는지, Windows에서 만들며 부딪힌 것, 스토어 제출 과정을 정리한다."
 ---
 
-> Microsoft Store 인증을 통과해 공개되면 이 문단을 지우고 게시한다. 스토어 주소: <https://apps.microsoft.com/detail/9P395VQ0R463>
-
 ## 들어가며
 
-안드로이드용 Wi-Fi 분석기 [Airlens](https://play.google.com/store/apps/details?id=app.airlens)를 11월 말에 Google Play에 냈다. 그런데 AP를 개발하고 검증하는 일상에서는 폰보다 노트북을 켜 둔 시간이 훨씬 길다. 그래서 같은 이름으로 Windows판을 만들었고, 오늘 Microsoft Store에 **무료**로 제출했다.
+안드로이드용 Wi-Fi 분석기 [Airlens](https://play.google.com/store/apps/details?id=app.airlens)를 11월 말에 Google Play에 냈다. 그런데 AP를 개발하고 검증하는 일상에서는 폰보다 노트북을 켜 둔 시간이 훨씬 길다. 그래서 같은 이름으로 Windows판을 만들었고, Microsoft Store에 **무료**로 출시했다.
 
 Windows용 Wi-Fi 분석기는 이미 여럿 있다. 그런데 Wi-Fi 7 AP를 띄워 놓고 보면 대부분 MLO가 묶인 링크인지, 320 MHz인지, 펑처링이 걸렸는지를 보여주지 못한다. 비콘에는 다 들어 있는데 파서가 EHT와 Multi-Link 요소를 아직 모르는 것이다. Airlens for Windows는 이 부분을 처음부터 목표로 잡았다.
 
@@ -63,7 +61,7 @@ Realtek 8812AU 계열 USB 어댑터에서 일부 BSS의 중심 주파수가 0으
 | 연령 등급 | IARC 설문(유틸리티, 전부 "아니요") → 전체 이용가. |
 | 스토어 목록 | 언어 칸은 패키지를 올린 뒤에 생긴다(매니페스트의 `Resources` 기준). 스크린샷은 1366×768 이상 PNG. |
 
-인증은 보통 몇 시간, 길면 영업일 3일이라고 한다. 통과하면 이 글을 공개한다.
+12월 5일에 제출해 12월 7일에 공개됐다. 첫 제출에서 반려 없이 인증을 통과했다.
 
 ## 마치며
 
