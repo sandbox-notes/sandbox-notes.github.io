@@ -2,6 +2,7 @@
 title: "How to Check If Your Home Router Has Been Hacked — A 10-Minute Checkup"
 date: 2026-12-08T06:30:00+09:00
 draft: false
+series: ["Everyday Security Checks"]
 tags: ["router", "wifi", "home network", "DNS", "security checkup"]
 description: "What happens when a router is hacked, the 6 things you can check at home in 10 minutes, and what to do if something looks off."
 ---

@@ -2,6 +2,7 @@
 title: "Is Public Wi-Fi Really Dangerous? I Checked With My Own Phone"
 date: 2026-12-08T07:00:00+09:00
 draft: false
+series: ["Everyday Security Checks"]
 tags: ["public wifi", "wifi security", "HTTPS", "VPN", "evil twin", "SNI"]
 description: "Is the old warning about cafe and airport Wi-Fi still true in 2026? In an isolated lab I connected only my own phone and captured exactly what an attacker on the same Wi-Fi can see."
 ---
