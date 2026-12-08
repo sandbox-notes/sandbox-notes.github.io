@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="'DejaVu Sans Mono','Consolas',monospace">
+  <rect width="760" height="320" rx="10" fill="#0d1117"/>
+  <rect width="760" height="34" rx="10" fill="#161b22"/>
+  <rect y="24" width="760" height="10" fill="#161b22"/>
+  <circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+  <text x="380" y="21" fill="#8b949e" font-size="12" text-anchor="middle">망 분리 — 뚫린 스마트 기기를 가두기</text>
+
+  <!-- Main network panel -->
+  <rect x="14" y="54" width="330" height="236" rx="8" fill="#0f2417" stroke="#2ea043"/>
+  <text x="30" y="80" fill="#7ee787" font-size="14">메인망 (PC·폰)</text>
+  <text x="30" y="112" fill="#c9d1d9" font-size="13">💻  노트북</text>
+  <text x="30" y="142" fill="#c9d1d9" font-size="13">📱  스마트폰</text>
+  <text x="30" y="172" fill="#c9d1d9" font-size="13">🗄️  NAS · 사진 · 문서</text>
+  <text x="30" y="214" fill="#7ee787" font-size="12.5">여기엔 중요한 게 다 있음.</text>
+  <text x="30" y="234" fill="#8b949e" font-size="12">→ IoT와 같은 망에 두지 않는다.</text>
+
+  <!-- Barrier -->
+  <rect x="360" y="54" width="40" height="236" rx="6" fill="#161b22" stroke="#30363d"/>
+  <text x="380" y="150" fill="#8b949e" font-size="11" text-anchor="middle" transform="rotate(90 380 170)">방화문 (망 분리 · AP isolation)</text>
+
+  <!-- IoT network panel -->
+  <rect x="416" y="54" width="330" height="236" rx="8" fill="#2d1113" stroke="#f85149"/>
+  <text x="432" y="80" fill="#ff7b72" font-size="14">IoT 전용망</text>
+  <text x="432" y="112" fill="#ff7b72" font-size="13">💡  스마트 전구  ← 뚫림</text>
+  <text x="432" y="142" fill="#c9d1d9" font-size="13">🔌  스마트 플러그</text>
+  <text x="432" y="172" fill="#c9d1d9" font-size="13">🔊  스피커 · 🧹 로봇청소기</text>
+  <text x="432" y="214" fill="#ff7b72" font-size="12.5">전구가 뚫려도 이 망에 갇힘.</text>
+  <text x="432" y="234" fill="#8b949e" font-size="12">→ 메인망으로 건너오지 못한다.</text>
+
+  <!-- blocked arrow -->
+  <text x="380" y="276" fill="#f85149" font-size="15" text-anchor="middle">✗  건너가기 차단</text>
+
+  <text x="730" y="312" fill="#484f58" font-size="11" text-anchor="end">Sandbox Notes</text>
+</svg>

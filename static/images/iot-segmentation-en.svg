@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="'DejaVu Sans Mono','Consolas',monospace">
+  <rect width="760" height="320" rx="10" fill="#0d1117"/>
+  <rect width="760" height="34" rx="10" fill="#161b22"/>
+  <rect y="24" width="760" height="10" fill="#161b22"/>
+  <circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+  <text x="380" y="21" fill="#8b949e" font-size="12" text-anchor="middle">Network separation — trapping a compromised smart device</text>
+
+  <!-- Main network panel -->
+  <rect x="14" y="54" width="330" height="236" rx="8" fill="#0f2417" stroke="#2ea043"/>
+  <text x="30" y="80" fill="#7ee787" font-size="14">Main network (PC · phone)</text>
+  <text x="30" y="112" fill="#c9d1d9" font-size="13">💻  laptop</text>
+  <text x="30" y="142" fill="#c9d1d9" font-size="13">📱  smartphone</text>
+  <text x="30" y="172" fill="#c9d1d9" font-size="13">🗄️  NAS · photos · documents</text>
+  <text x="30" y="214" fill="#7ee787" font-size="12.5">Everything important lives here.</text>
+  <text x="30" y="234" fill="#8b949e" font-size="12">→ Don't put IoT on this network.</text>
+
+  <!-- Barrier -->
+  <rect x="360" y="54" width="40" height="236" rx="6" fill="#161b22" stroke="#30363d"/>
+  <text x="380" y="150" fill="#8b949e" font-size="10.5" text-anchor="middle" transform="rotate(90 380 170)">fire door (separate net · AP isolation)</text>
+
+  <!-- IoT network panel -->
+  <rect x="416" y="54" width="330" height="236" rx="8" fill="#2d1113" stroke="#f85149"/>
+  <text x="432" y="80" fill="#ff7b72" font-size="14">IoT-only network</text>
+  <text x="432" y="112" fill="#ff7b72" font-size="13">💡  smart bulb  ← compromised</text>
+  <text x="432" y="142" fill="#c9d1d9" font-size="13">🔌  smart plug</text>
+  <text x="432" y="172" fill="#c9d1d9" font-size="13">🔊  speaker · 🧹 robot vacuum</text>
+  <text x="432" y="214" fill="#ff7b72" font-size="12.5">A hacked bulb is stuck here.</text>
+  <text x="432" y="234" fill="#8b949e" font-size="12">→ It can't cross to the main net.</text>
+
+  <!-- blocked arrow -->
+  <text x="380" y="276" fill="#f85149" font-size="15" text-anchor="middle">✗  crossing blocked</text>
+
+  <text x="730" y="312" fill="#484f58" font-size="11" text-anchor="end">Sandbox Notes</text>
+</svg>
