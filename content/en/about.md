@@ -8,6 +8,9 @@ description: "What this blog covers and the principles behind it."
 
 A place where I run malware in an isolated lab and write down **what I verified and what I could not**. It is also a public log of my path toward becoming a security professional.
 
+> ⭐ **New here? — [Everyday Security Checks: all 10 posts at a glance](/en/posts/everyday-security-index/)**
+> A series of security checkups you can do at home in 10 minutes, no expertise needed. Public Wi-Fi, routers, phones, account security, phishing, backups — with priorities and a reading order on one page.
+
 ## Topics
 
 - **Lab setup**: VMware isolated networking, REMnux, FlareVM, INetSim, and the places I got stuck
