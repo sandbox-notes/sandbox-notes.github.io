@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="'DejaVu Sans Mono','Consolas',monospace">
+  <rect width="760" height="360" rx="10" fill="#0d1117"/>
+  <rect width="760" height="34" rx="10" fill="#161b22"/>
+  <rect y="24" width="760" height="10" fill="#161b22"/>
+  <circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+  <text x="380" y="21" fill="#8b949e" font-size="12" text-anchor="middle">Anatomy of a fake bank email — four signals</text>
+
+  <!-- fake email card -->
+  <rect x="40" y="52" width="470" height="284" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="58" y="80" fill="#8b949e" font-size="12">From: ABC Bank Security Center</text>
+  <text x="58" y="100" fill="#ff7b72" font-size="13">&lt;security@abc-bank-secure.com&gt;</text>
+  <line x1="58" y1="112" x2="492" y2="112" stroke="#30363d"/>
+  <text x="58" y="138" fill="#c9d1d9" font-size="13.5">[URGENT] Your account is suspended</text>
+  <text x="58" y="168" fill="#c9d1d9" font-size="12.5">Dear customer, verify your identity within</text>
+  <text x="58" y="186" fill="#c9d1d9" font-size="12.5">24 hours or your account is closed permanently.</text>
+  <text x="58" y="220" fill="#58a6ff" font-size="12.5" text-decoration="underline">&#9654; Verify my identity now</text>
+  <text x="58" y="238" fill="#6e7681" font-size="10.5">Actual link: http://abc-bank.com.verify-id.ru/login</text>
+  <rect x="58" y="258" width="190" height="26" rx="5" fill="#21262d" stroke="#30363d"/>
+  <text x="68" y="275" fill="#c9d1d9" font-size="12">&#128206; identity-verify.apk</text>
+
+  <!-- annotations -->
+  <text x="528" y="100" fill="#f85149" font-size="12">(1) unofficial domain</text>
+  <text x="528" y="146" fill="#f85149" font-size="12">(2) urgency / threat</text>
+  <text x="528" y="232" fill="#f85149" font-size="12">(3) real destination</text>
+  <text x="528" y="248" fill="#f85149" font-size="12">    differs (.ru)</text>
+  <text x="528" y="278" fill="#f85149" font-size="12">(4) suspicious .apk</text>
+
+  <text x="380" y="352" fill="#7ee787" font-size="12" text-anchor="middle">See even one? Verify via the official app or number, not the link.</text>
+  <text x="730" y="332" fill="#484f58" font-size="11" text-anchor="end">Sandbox Notes</text>
+</svg>
