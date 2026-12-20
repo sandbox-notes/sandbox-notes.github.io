@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 7 MLO 2 — Bundling Three Links in One Association: ML Setup and MLD-Level Keys"
-date: 2027-01-05T09:00:00+09:00
+date: 2026-12-31T09:00:00+09:00
 draft: false
 series: ["Wi-Fi 7 MLO"]
 tags: ["Wi-Fi 7", "802.11be", "MLO", "4-way handshake", "WPA3", "SAE", "GCMP-256"]

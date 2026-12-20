@@ -1,6 +1,6 @@
 ---
 title: "WPA3 Deep Dive 3 — Enhanced Open and WPA3-Enterprise: Password-less Networks and Corporate Networks"
-date: 2027-01-20T09:00:00+09:00
+date: 2027-01-10T09:00:00+09:00
 draft: false
 series: ["WPA3 Deep Dive"]
 tags: ["WPA3", "OWE", "Enhanced Open", "WPA3-Enterprise", "802.1X", "EAP-TLS", "192-bit", "RADIUS"]

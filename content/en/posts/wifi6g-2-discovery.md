@@ -1,6 +1,6 @@
 ---
 title: "6 GHz Deep Dive 2 — Discovery and Security Requirements: RNR, FILS Discovery, and No WPA2"
-date: 2027-01-29T09:00:00+09:00
+date: 2027-01-16T09:00:00+09:00
 draft: false
 series: ["6 GHz Deep Dive"]
 tags: ["6GHz", "RNR", "FILS Discovery", "Short SSID", "Probe", "WPA3", "OWE", "PMF"]

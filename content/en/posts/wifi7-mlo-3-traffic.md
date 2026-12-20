@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 7 MLO 3 — Which Link Gets the Frame: TID-to-Link Mapping, EMLSR Switching Cost, Link Reconfiguration"
-date: 2027-01-08T09:00:00+09:00
+date: 2027-01-02T09:00:00+09:00
 draft: false
 series: ["Wi-Fi 7 MLO"]
 tags: ["Wi-Fi 7", "802.11be", "MLO", "TTLM", "EMLSR", "power save", "critical update"]

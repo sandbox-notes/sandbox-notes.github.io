@@ -1,6 +1,6 @@
 ---
 title: "6 GHz 깊이 보기 ③ — 송신 전력과 AFC: 왜 넓은 채널이 오히려 멀리 가나"
-date: 2027-02-01T09:00:00+09:00
+date: 2027-01-18T09:00:00+09:00
 draft: false
 series: ["6GHz 깊이 보기"]
 tags: ["6GHz", "LPI", "Standard Power", "VLP", "AFC", "PSD", "EIRP", "커버리지"]

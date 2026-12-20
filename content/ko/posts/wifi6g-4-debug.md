@@ -1,6 +1,6 @@
 ---
 title: "6 GHz 깊이 보기 ④ — 캡처와 진단: 안 보이고, 안 붙고, 금방 끊길 때"
-date: 2027-02-04T09:00:00+09:00
+date: 2027-01-20T09:00:00+09:00
 draft: false
 series: ["6GHz 깊이 보기"]
 tags: ["6GHz", "Wireshark", "monitor mode", "regulatory", "RNR", "트러블슈팅", "체크리스트"]

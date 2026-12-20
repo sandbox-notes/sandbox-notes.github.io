@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi Roaming 5 — Security While Roaming: What Gets Opened When Handoffs Get Fast"
-date: 2026-12-30T09:00:00+09:00
+date: 2026-12-27T09:00:00+09:00
 draft: false
 series: ["Wi-Fi Roaming"]
 tags: ["Wi-Fi", "roaming", "security", "802.11r", "PMF", "WPA3", "KRACK", "PMKID"]

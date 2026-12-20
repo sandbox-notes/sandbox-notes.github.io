@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 7 MLO 4 — Seeing It for Yourself: Multi-Link Capture, Troubleshooting, Security Review"
-date: 2027-01-11T09:00:00+09:00
+date: 2027-01-04T09:00:00+09:00
 draft: false
 series: ["Wi-Fi 7 MLO"]
 tags: ["Wi-Fi 7", "802.11be", "MLO", "Wireshark", "capture", "debugging", "PMF", "security review"]

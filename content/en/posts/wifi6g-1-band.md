@@ -1,6 +1,6 @@
 ---
 title: "6 GHz Deep Dive 1 — Band and Channels: How 1200 MHz Is Divided"
-date: 2027-01-26T09:00:00+09:00
+date: 2027-01-14T09:00:00+09:00
 draft: false
 series: ["6 GHz Deep Dive"]
 tags: ["6GHz", "Wi-Fi 6E", "Wi-Fi 7", "PSC", "Channels", "320MHz", "hostapd"]

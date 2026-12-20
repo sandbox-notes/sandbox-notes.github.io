@@ -1,6 +1,6 @@
 ---
 title: "WPA3 Deep Dive 2 — The Transition Mode Trap: Downgrades, Transition Disable, SAE-PK"
-date: 2027-01-17T09:00:00+09:00
+date: 2027-01-08T09:00:00+09:00
 draft: false
 series: ["WPA3 Deep Dive"]
 tags: ["WPA3", "transition mode", "downgrade", "Transition Disable", "SAE-PK", "evil twin", "hostapd"]

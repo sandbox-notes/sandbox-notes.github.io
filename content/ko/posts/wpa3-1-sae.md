@@ -1,6 +1,6 @@
 ---
 title: "WPA3 깊이 보기 ① — SAE: 비밀번호를 보내지 않고 서로 확인하는 법"
-date: 2027-01-14T09:00:00+09:00
+date: 2027-01-06T09:00:00+09:00
 draft: false
 series: ["WPA3 깊이 보기"]
 tags: ["WPA3", "SAE", "Dragonfly", "H2E", "Dragonblood", "PMKID", "hostapd"]

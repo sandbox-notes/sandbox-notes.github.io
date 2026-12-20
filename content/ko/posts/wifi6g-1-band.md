@@ -1,6 +1,6 @@
 ---
 title: "6 GHz 깊이 보기 ① — 대역과 채널: 1200 MHz를 어떻게 나눠 쓰나"
-date: 2027-01-26T09:00:00+09:00
+date: 2027-01-14T09:00:00+09:00
 draft: false
 series: ["6GHz 깊이 보기"]
 tags: ["6GHz", "Wi-Fi 6E", "Wi-Fi 7", "PSC", "채널", "320MHz", "hostapd"]

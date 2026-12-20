@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 7 MLO ④ — 눈으로 확인하기: 다중 링크 캡처, 장애 진단, 보안 점검"
-date: 2027-01-11T09:00:00+09:00
+date: 2027-01-04T09:00:00+09:00
 draft: false
 series: ["Wi-Fi 7 MLO"]
 tags: ["Wi-Fi 7", "802.11be", "MLO", "Wireshark", "캡처", "디버깅", "PMF", "보안점검"]
