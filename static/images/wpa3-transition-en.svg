@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="'DejaVu Sans Mono','Consolas',monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#484f58"/></marker></defs>
+<rect width="760" height="440" rx="10" fill="#0d1117"/>
+<rect width="760" height="34" rx="10" fill="#161b22"/>
+<rect y="24" width="760" height="10" fill="#161b22"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+<text x="380.0" y="21" fill="#8b949e" font-size="12" text-anchor="middle">Transition mode downgrade and defences</text>
+<rect x="20" y="56" width="200" height="56" rx="6" fill="#161b22" stroke="#27c93f" stroke-width="1.5"/>
+<text x="120" y="80" fill="#27c93f" font-size="13.5" text-anchor="middle">real AP</text>
+<text x="120" y="100" fill="#8b949e" font-size="10.5" text-anchor="middle">AKM 2+8, PMF optional</text>
+<rect x="20" y="140" width="200" height="56" rx="6" fill="#161b22" stroke="#f85149" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="120" y="164" fill="#f85149" font-size="13" text-anchor="middle">fake AP (same SSID)</text>
+<text x="120" y="184" fill="#8b949e" font-size="10.5" text-anchor="middle">advertises AKM 2 only</text>
+<rect x="300" y="98" width="150" height="56" rx="6" fill="#161b22" stroke="#79c0ff" stroke-width="1.5"/>
+<text x="375" y="130" fill="#79c0ff" font-size="13.5" text-anchor="middle">WPA3 client</text>
+<path d="M298 118 L224 88" stroke="#484f58" stroke-width="1.5" fill="none" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<path d="M298 136 L224 166" stroke="#f85149" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="380" y="214" fill="#f85149" font-size="10.5" text-anchor="middle">M1 → gets M2</text>
+<rect x="540" y="140" width="200" height="56" rx="6" fill="#161b22" stroke="#f85149" stroke-width="1.5"/>
+<text x="640" y="172" fill="#f85149" font-size="13" text-anchor="middle">offline guessing</text>
+<path d="M222 186 L536 172" stroke="#f85149" stroke-width="1.5" fill="none" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<path d="M20 226 L740 226" stroke="#30363d" stroke-width="1" fill="none"/>
+<rect x="20" y="244" width="720" height="48" rx="6" fill="#161b22" stroke="#ffd33d" stroke-width="1.5"/>
+<text x="38" y="265" fill="#ffd33d" font-size="13" text-anchor="start">Transition Disable (KDE in M3)</text>
+<text x="38" y="283" fill="#c9d1d9" font-size="11.5" text-anchor="start">once joined with WPA3, this SSID is WPA3 only</text>
+<rect x="20" y="302" width="720" height="48" rx="6" fill="#161b22" stroke="#d2a8ff" stroke-width="1.5"/>
+<text x="38" y="323" fill="#d2a8ff" font-size="13" text-anchor="start">separate SSIDs, H2E only</text>
+<text x="38" y="341" fill="#c9d1d9" font-size="11.5" text-anchor="start">a WPA3-only SSID has no PSK path at all</text>
+<rect x="20" y="360" width="720" height="48" rx="6" fill="#161b22" stroke="#27c93f" stroke-width="1.5"/>
+<text x="38" y="381" fill="#27c93f" font-size="13" text-anchor="start">SAE-PK</text>
+<text x="38" y="399" fill="#c9d1d9" font-size="11.5" text-anchor="start">password = AP public key fingerprint → fake AP fails</text>
+<text x="744" y="432" fill="#484f58" font-size="11" text-anchor="end">Sandbox Notes</text>
+</svg>
