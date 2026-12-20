@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="'DejaVu Sans Mono','Consolas',monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#484f58"/></marker></defs>
+<rect width="760" height="440" rx="10" fill="#0d1117"/>
+<rect width="760" height="34" rx="10" fill="#161b22"/>
+<rect y="24" width="760" height="10" fill="#161b22"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+<text x="380.0" y="21" fill="#8b949e" font-size="12" text-anchor="middle">신호 세기에서 실제 처리량까지</text>
+<rect x="20" y="52" width="128" height="70" rx="6" fill="#161b22" stroke="#79c0ff" stroke-width="1.5"/>
+<text x="84" y="82" fill="#79c0ff" font-size="14" text-anchor="middle">RSSI −55</text>
+<text x="84" y="106" fill="#8b949e" font-size="10.5" text-anchor="middle">노이즈 −92</text>
+<path d="M150 87 L166 87" stroke="#484f58" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="168" y="52" width="128" height="70" rx="6" fill="#161b22" stroke="#27c93f" stroke-width="1.5"/>
+<text x="232" y="82" fill="#27c93f" font-size="14" text-anchor="middle">SNR 37 dB</text>
+<text x="232" y="106" fill="#8b949e" font-size="10.5" text-anchor="middle">SINR이 기준</text>
+<path d="M298 87 L314 87" stroke="#484f58" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="316" y="52" width="128" height="70" rx="6" fill="#161b22" stroke="#d2a8ff" stroke-width="1.5"/>
+<text x="380" y="82" fill="#d2a8ff" font-size="14" text-anchor="middle">MCS 11</text>
+<text x="380" y="106" fill="#8b949e" font-size="10.5" text-anchor="middle">1024-QAM 5/6</text>
+<path d="M446 87 L462 87" stroke="#484f58" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="464" y="52" width="128" height="70" rx="6" fill="#161b22" stroke="#ffd33d" stroke-width="1.5"/>
+<text x="528" y="82" fill="#ffd33d" font-size="14" text-anchor="middle">PHY 1201</text>
+<text x="528" y="106" fill="#8b949e" font-size="10.5" text-anchor="middle">80 MHz · 2 스트림</text>
+<path d="M594 87 L610 87" stroke="#484f58" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="612" y="52" width="128" height="70" rx="6" fill="#161b22" stroke="#ffa657" stroke-width="1.5"/>
+<text x="676" y="82" fill="#ffa657" font-size="14" text-anchor="middle">처리량</text>
+<text x="676" y="106" fill="#8b949e" font-size="10.5" text-anchor="middle">직접 잰다</text>
+<text x="380" y="150" fill="#ffd33d" font-size="12" text-anchor="middle">PHY = 부반송파 980 × 10비트 × 5/6 × 2 / 13.6 µs = 1201 Mbps</text>
+<text x="380" y="174" fill="#8b949e" font-size="11" text-anchor="middle">폭 ×2 → 노이즈 +3 dB → 같은 RSSI면 SNR −3 dB</text>
+<path d="M20 192 L740 192" stroke="#30363d" stroke-width="1" fill="none"/>
+<text x="30" y="216" fill="#c9d1d9" font-size="12.5" text-anchor="start">PHY와 처리량 사이에서 빠지는 것</text>
+<rect x="20" y="232" width="226" height="34" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="133" y="254" fill="#c9d1d9" font-size="11.5" text-anchor="middle">채널 대기·백오프</text>
+<rect x="262" y="232" width="226" height="34" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="375" y="254" fill="#c9d1d9" font-size="11.5" text-anchor="middle">프리앰블</text>
+<rect x="504" y="232" width="226" height="34" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="617" y="254" fill="#c9d1d9" font-size="11.5" text-anchor="middle">Block Ack·SIFS</text>
+<rect x="20" y="278" width="226" height="34" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="133" y="300" fill="#c9d1d9" font-size="11.5" text-anchor="middle">헤더·암호화</text>
+<rect x="262" y="278" width="226" height="34" rx="6" fill="#161b22" stroke="#f85149" stroke-width="1.5"/>
+<text x="375" y="300" fill="#f85149" font-size="11.5" text-anchor="middle">재전송</text>
+<rect x="504" y="278" width="226" height="34" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="617" y="300" fill="#c9d1d9" font-size="11.5" text-anchor="middle">다른 단말·이웃</text>
+<rect x="20" y="336" width="720" height="70" rx="6" fill="#161b22" stroke="#27c93f" stroke-width="1.5"/>
+<text x="380" y="362" fill="#27c93f" font-size="12" text-anchor="middle">A-MPDU 집적: 한 번 잡은 기회에 여러 프레임 → 고정 비용을 한 번만</text>
+<rect x="200" y="376" width="22" height="18" rx="3" fill="#27c93f" fill-opacity="0.75"/>
+<rect x="226" y="376" width="22" height="18" rx="3" fill="#27c93f" fill-opacity="0.75"/>
+<rect x="252" y="376" width="22" height="18" rx="3" fill="#27c93f" fill-opacity="0.75"/>
+<rect x="278" y="376" width="22" height="18" rx="3" fill="#27c93f" fill-opacity="0.75"/>
+<rect x="304" y="376" width="22" height="18" rx="3" fill="#27c93f" fill-opacity="0.75"/>
+<rect x="330" y="376" width="22" height="18" rx="3" fill="#27c93f" fill-opacity="0.75"/>
+<rect x="356" y="376" width="22" height="18" rx="3" fill="#27c93f" fill-opacity="0.75"/>
+<rect x="382" y="376" width="22" height="18" rx="3" fill="#27c93f" fill-opacity="0.75"/>
+<rect x="408" y="376" width="22" height="18" rx="3" fill="#27c93f" fill-opacity="0.75"/>
+<rect x="434" y="376" width="22" height="18" rx="3" fill="#27c93f" fill-opacity="0.75"/>
+<rect x="460" y="376" width="22" height="18" rx="3" fill="#27c93f" fill-opacity="0.75"/>
+<rect x="486" y="376" width="22" height="18" rx="3" fill="#27c93f" fill-opacity="0.75"/>
+<rect x="160" y="376" width="34" height="18" rx="3" fill="#8b949e" fill-opacity="0.8"/>
+<rect x="516" y="376" width="40" height="18" rx="3" fill="#79c0ff" fill-opacity="0.8"/>
+<text x="744" y="432" fill="#484f58" font-size="11" text-anchor="end">Sandbox Notes</text>
+</svg>
