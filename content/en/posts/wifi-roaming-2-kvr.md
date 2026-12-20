@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi Roaming, Part 2 — 802.11k, v and r: Three Standards That Help the Client Decide"
-date: 2026-12-21T09:00:00+09:00
+date: 2026-12-20T12:00:00+09:00
 draft: false
 series: ["Wi-Fi Roaming"]
 tags: ["Wi-Fi", "roaming", "802.11k", "802.11v", "802.11r", "Fast BSS Transition", "hostapd"]

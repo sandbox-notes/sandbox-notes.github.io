@@ -1,6 +1,6 @@
 ---
 title: "WPA3 Deep Dive 1 — SAE: Proving You Know the Password Without Sending It"
-date: 2027-01-06T09:00:00+09:00
+date: 2026-12-20T13:20:00+09:00
 draft: false
 series: ["WPA3 Deep Dive"]
 tags: ["WPA3", "SAE", "Dragonfly", "H2E", "Dragonblood", "PMKID", "hostapd"]

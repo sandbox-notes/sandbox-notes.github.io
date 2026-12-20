@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 성능 측정 깊이 보기 ③ — 지연과 공중 시간: 빠른데 왜 끊기나"
-date: 2027-01-26T09:00:00+09:00
+date: 2026-12-20T15:00:00+09:00
 draft: false
 series: ["Wi-Fi 성능 측정 깊이 보기"]
 tags: ["Wi-Fi", "성능", "지연", "bufferbloat", "airtime", "채널 사용률", "WMM", "절전"]

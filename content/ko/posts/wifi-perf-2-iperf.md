@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 성능 측정 깊이 보기 ② — 처리량 재기: iperf3를 제대로 쓰는 법"
-date: 2027-01-24T09:00:00+09:00
+date: 2026-12-20T14:50:00+09:00
 draft: false
 series: ["Wi-Fi 성능 측정 깊이 보기"]
 tags: ["Wi-Fi", "성능", "iperf3", "TCP", "UDP", "처리량", "측정 방법"]

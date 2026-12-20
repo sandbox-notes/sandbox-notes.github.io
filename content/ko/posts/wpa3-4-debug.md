@@ -1,6 +1,6 @@
 ---
 title: "WPA3 깊이 보기 ④ — 캡처로 확인하고, 안 붙을 때 원인 좁히기"
-date: 2027-01-12T09:00:00+09:00
+date: 2026-12-20T13:50:00+09:00
 draft: false
 series: ["WPA3 깊이 보기"]
 tags: ["WPA3", "SAE", "Wireshark", "캡처", "디버깅", "wpa_supplicant", "hostapd", "보안점검"]

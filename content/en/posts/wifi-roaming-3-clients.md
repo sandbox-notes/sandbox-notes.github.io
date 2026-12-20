@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi Roaming, Part 3 — When iPhone, Android and Windows Roam, and How to Measure Roam Time"
-date: 2026-12-23T09:00:00+09:00
+date: 2026-12-20T12:10:00+09:00
 draft: false
 series: ["Wi-Fi Roaming"]
 tags: ["Wi-Fi", "roaming", "iOS", "Android", "Windows", "roam trigger", "measurement"]

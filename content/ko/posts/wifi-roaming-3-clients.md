@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 로밍 ③ — iPhone·안드로이드·Windows는 언제 로밍하나, 그리고 로밍 시간 재는 법"
-date: 2026-12-23T09:00:00+09:00
+date: 2026-12-20T12:10:00+09:00
 draft: false
 series: ["Wi-Fi 로밍"]
 tags: ["Wi-Fi", "로밍", "iOS", "Android", "Windows", "roam trigger", "측정"]

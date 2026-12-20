@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 7 MLO ③ — 어느 링크로 보낼까: TID-to-Link Mapping, EMLSR 전환 비용, 링크 재구성"
-date: 2027-01-02T09:00:00+09:00
+date: 2026-12-20T13:00:00+09:00
 draft: false
 series: ["Wi-Fi 7 MLO"]
 tags: ["Wi-Fi 7", "802.11be", "MLO", "TTLM", "EMLSR", "절전", "critical update"]

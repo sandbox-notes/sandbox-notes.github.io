@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi Performance Deep Dive 3 — Latency and Airtime: Fast, So Why Does It Stutter?"
-date: 2027-01-26T09:00:00+09:00
+date: 2026-12-20T15:00:00+09:00
 draft: false
 series: ["Wi-Fi Performance Deep Dive"]
 tags: ["Wi-Fi", "Performance", "Latency", "Bufferbloat", "Airtime", "Channel utilization", "WMM", "Power save"]

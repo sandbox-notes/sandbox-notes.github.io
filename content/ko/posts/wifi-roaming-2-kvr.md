@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 로밍 ② — 802.11k·v·r, 단말의 판단을 돕는 세 표준"
-date: 2026-12-21T09:00:00+09:00
+date: 2026-12-20T12:00:00+09:00
 draft: false
 series: ["Wi-Fi 로밍"]
 tags: ["Wi-Fi", "로밍", "802.11k", "802.11v", "802.11r", "Fast BSS Transition", "hostapd"]

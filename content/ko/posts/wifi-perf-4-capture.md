@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 성능 측정 깊이 보기 ④ — 캡처로 성능 진단: MCS, 재시도, 집적을 프레임에서 읽기"
-date: 2027-01-28T09:00:00+09:00
+date: 2026-12-20T15:10:00+09:00
 draft: false
 series: ["Wi-Fi 성능 측정 깊이 보기"]
 tags: ["Wi-Fi", "성능", "Wireshark", "radiotap", "A-MPDU", "Block Ack", "재시도", "체크리스트"]

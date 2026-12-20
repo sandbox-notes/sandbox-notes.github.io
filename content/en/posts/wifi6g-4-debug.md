@@ -1,6 +1,6 @@
 ---
 title: "6 GHz Deep Dive 4 — Capture and Troubleshooting: Invisible, Won't Connect, Drops Quickly"
-date: 2027-01-20T09:00:00+09:00
+date: 2026-12-20T14:30:00+09:00
 draft: false
 series: ["6 GHz Deep Dive"]
 tags: ["6GHz", "Wireshark", "monitor mode", "regulatory", "RNR", "Troubleshooting", "Checklist"]

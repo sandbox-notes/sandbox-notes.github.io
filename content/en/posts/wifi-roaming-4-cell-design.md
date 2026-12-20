@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi Roaming, Part 4 — Cell Design for Good Roaming: Overlap, Power, Channels and the Mesh Traps"
-date: 2026-12-25T09:00:00+09:00
+date: 2026-12-20T12:20:00+09:00
 draft: false
 series: ["Wi-Fi Roaming"]
 tags: ["Wi-Fi", "roaming", "cell design", "transmit power", "channel planning", "mesh", "EasyMesh"]

@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 7 MLO 1 — Three BSSIDs, One AP: MLD Structure and Link Discovery"
-date: 2026-12-29T09:00:00+09:00
+date: 2026-12-20T12:40:00+09:00
 draft: false
 series: ["Wi-Fi 7 MLO"]
 tags: ["Wi-Fi 7", "802.11be", "MLO", "MLD", "EMLSR", "RNR", "AP"]

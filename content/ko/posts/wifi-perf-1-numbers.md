@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 성능 측정 깊이 보기 ① — 숫자 읽기: RSSI, SNR, MCS, 링크 속도"
-date: 2027-01-22T09:00:00+09:00
+date: 2026-12-20T14:40:00+09:00
 draft: false
 series: ["Wi-Fi 성능 측정 깊이 보기"]
 tags: ["Wi-Fi", "성능", "RSSI", "SNR", "MCS", "링크 속도", "PHY rate"]

@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi Performance Deep Dive 4 — Diagnosing from Captures: Reading MCS, Retries and Aggregation in Frames"
-date: 2027-01-28T09:00:00+09:00
+date: 2026-12-20T15:10:00+09:00
 draft: false
 series: ["Wi-Fi Performance Deep Dive"]
 tags: ["Wi-Fi", "Performance", "Wireshark", "radiotap", "A-MPDU", "Block Ack", "Retries", "Checklist"]

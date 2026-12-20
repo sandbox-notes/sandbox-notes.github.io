@@ -1,6 +1,6 @@
 ---
 title: "WPA3 깊이 보기 ③ — Enhanced Open과 WPA3-Enterprise: 비밀번호 없는 망과 회사 망"
-date: 2027-01-10T09:00:00+09:00
+date: 2026-12-20T13:40:00+09:00
 draft: false
 series: ["WPA3 깊이 보기"]
 tags: ["WPA3", "OWE", "Enhanced Open", "WPA3-Enterprise", "802.1X", "EAP-TLS", "192비트", "RADIUS"]

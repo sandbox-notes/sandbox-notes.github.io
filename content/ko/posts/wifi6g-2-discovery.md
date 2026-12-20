@@ -1,6 +1,6 @@
 ---
 title: "6 GHz 깊이 보기 ② — 찾기와 보안 요구: RNR, FILS Discovery, 그리고 WPA2 금지"
-date: 2027-01-16T09:00:00+09:00
+date: 2026-12-20T14:10:00+09:00
 draft: false
 series: ["6GHz 깊이 보기"]
 tags: ["6GHz", "RNR", "FILS Discovery", "Short SSID", "Probe", "WPA3", "OWE", "PMF"]

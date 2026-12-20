@@ -1,6 +1,6 @@
 ---
 title: "6 GHz Deep Dive 3 — Transmit Power and AFC: Why Wider Channels Go Further"
-date: 2027-01-18T09:00:00+09:00
+date: 2026-12-20T14:20:00+09:00
 draft: false
 series: ["6 GHz Deep Dive"]
 tags: ["6GHz", "LPI", "Standard Power", "VLP", "AFC", "PSD", "EIRP", "Coverage"]

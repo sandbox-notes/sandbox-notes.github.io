@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 7 MLO ② — 한 번의 연결로 링크 셋을 묶는 법: ML 연결과 MLD 단위 키"
-date: 2026-12-31T09:00:00+09:00
+date: 2026-12-20T12:50:00+09:00
 draft: false
 series: ["Wi-Fi 7 MLO"]
 tags: ["Wi-Fi 7", "802.11be", "MLO", "4-way handshake", "WPA3", "SAE", "GCMP-256"]

@@ -1,6 +1,6 @@
 ---
 title: "WPA3 깊이 보기 ② — 전환 모드의 함정: 다운그레이드, Transition Disable, SAE-PK"
-date: 2027-01-08T09:00:00+09:00
+date: 2026-12-20T13:30:00+09:00
 draft: false
 series: ["WPA3 깊이 보기"]
 tags: ["WPA3", "전환 모드", "다운그레이드", "Transition Disable", "SAE-PK", "evil twin", "hostapd"]

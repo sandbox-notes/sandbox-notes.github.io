@@ -1,6 +1,6 @@
 ---
 title: "WPA3 Deep Dive 4 — Checking It in Captures and Narrowing Down Why It Won't Connect"
-date: 2027-01-12T09:00:00+09:00
+date: 2026-12-20T13:50:00+09:00
 draft: false
 series: ["WPA3 Deep Dive"]
 tags: ["WPA3", "SAE", "Wireshark", "capture", "debugging", "wpa_supplicant", "hostapd", "security review"]

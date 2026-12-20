@@ -1,6 +1,6 @@
 ---
 title: "Wi-Fi 로밍 ⑤ — 로밍 중 보안: 빨라진 만큼 어디가 열리나"
-date: 2026-12-27T09:00:00+09:00
+date: 2026-12-20T12:30:00+09:00
 draft: false
 series: ["Wi-Fi 로밍"]
 tags: ["Wi-Fi", "로밍", "보안", "802.11r", "PMF", "WPA3", "KRACK", "PMKID"]
