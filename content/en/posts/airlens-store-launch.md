@@ -125,6 +125,8 @@ Version 2.2.0, which I am finishing now, adds **one-click diagnosis**. One butto
 
 On my own line (90 down / 950 up), with a 1.9 Gbps Wi-Fi link and 84 Mbps download, it correctly said "Wi-Fi is fast; the internet connection is the limit". How I caught its false alarms along the way is the next post.
 
+> **Next in the series:** what I think matters most in this app, [the security checks in the report](/en/posts/airlens-security-report/): what it judges nearby APs and this device by, and where it stops.
+
 ## Closing
 
 Having been through both stores, the highest wall for a solo developer was not the code. It was **getting 12 people to actually use the app for 14 days**. Thank you to the family and friends who tapped that link.

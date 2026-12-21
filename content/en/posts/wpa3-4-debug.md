@@ -133,6 +133,8 @@ The figures in this series come from standards and public material. Measuring on
 - [ ] For Wi-Fi 7 APs: AKM 24, GCMP-256, beacon protection
 - [ ] Have you checked beacon RSNE/RSNXE, SAE status codes and Association RSNE in a capture at least once? (Part 4)
 
+> **Check it with Airlens.** The settings in this post show up as concrete checks in [the Airlens report security checks](/en/posts/airlens-security-report/): downgrade, PMF and transition mode on nearby APs, plus certificate and DNS state on this device, on one page.
+
 ## Wrapping up
 
 WPA3 is one name with many parts: SAE for Personal, Transition Disable and SAE-PK guarding around it, OWE for open networks, PMF and 192-bit mode for corporate networks. When a connection fails, the job is finding **where in those parts the two sides' expectations diverged**, and the order is always the same: the beacon's advertisement → SAE status codes → the AKM in the association request → the 4-way handshake.

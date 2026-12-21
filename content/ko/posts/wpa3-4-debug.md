@@ -133,6 +133,8 @@ network={
 - [ ] Wi-Fi 7 AP라면 AKM 24, GCMP-256, 비콘 보호
 - [ ] 캡처로 비콘 RSNE·RSNXE, SAE 상태 코드, Association RSNE를 한 번씩 확인했는가(4편)
 
+> **Airlens로 바로 점검하기.** 이 글에서 다룬 설정은 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에서 실제 점검 항목으로 나온다. 주변 AP의 다운그레이드·PMF·전환 모드와 내 단말의 인증서·DNS 상태를 한 장에 모아 보여 준다.
+
 ## 마치며
 
 WPA3는 이름 하나지만 속은 여러 부품이다. Personal의 SAE, 그 주변을 지키는 Transition Disable과 SAE-PK, 개방망의 OWE, 회사망의 PMF와 192비트 모드. 연결이 안 될 때는 이 부품 중 **어디서 양쪽 기대가 어긋났는지**를 찾는 일이고, 순서는 늘 같다. 비콘의 광고 → SAE 상태 코드 → 연결 요청의 AKM → 4-way handshake.

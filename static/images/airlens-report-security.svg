@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="'DejaVu Sans Mono','Consolas',monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#484f58"/></marker></defs>
+<rect width="760" height="470" rx="10" fill="#0d1117"/>
+<rect width="760" height="34" rx="10" fill="#161b22"/>
+<rect y="24" width="760" height="10" fill="#161b22"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+<text x="380.0" y="21" fill="#8b949e" font-size="12" text-anchor="middle">Airlens 보고서의 보안 점검 — 주변 AP와 내 단말을 한 장에</text>
+<rect x="20" y="48" width="348" height="330" rx="6" fill="#161b22" stroke="#ffd33d" stroke-width="1.5"/>
+<text x="194" y="70" fill="#ffd33d" font-size="13" text-anchor="middle">주변 AP · 비컨만 보고 판단</text>
+<rect x="32" y="86" width="48" height="18" rx="3" fill="#f85149" fill-opacity="0.9"/>
+<text x="56" y="99" fill="#0d1117" font-size="10.5" text-anchor="middle">심각</text>
+<text x="90" y="99" fill="#c9d1d9" font-size="11.5" text-anchor="start">같은 SSID에 보호/개방 동시</text>
+<rect x="32" y="112" width="48" height="18" rx="3" fill="#f85149" fill-opacity="0.9"/>
+<text x="56" y="125" fill="#0d1117" font-size="10.5" text-anchor="middle">심각</text>
+<text x="90" y="125" fill="#c9d1d9" font-size="11.5" text-anchor="start">WEP 암호화</text>
+<rect x="32" y="138" width="48" height="18" rx="3" fill="#ffa657" fill-opacity="0.9"/>
+<text x="56" y="151" fill="#0d1117" font-size="10.5" text-anchor="middle">경고</text>
+<text x="90" y="151" fill="#c9d1d9" font-size="11.5" text-anchor="start">TKIP / WPA1 남음</text>
+<rect x="32" y="164" width="48" height="18" rx="3" fill="#ffa657" fill-opacity="0.9"/>
+<text x="56" y="177" fill="#0d1117" font-size="10.5" text-anchor="middle">경고</text>
+<text x="90" y="177" fill="#c9d1d9" font-size="11.5" text-anchor="start">PMF(802.11w) 없음</text>
+<rect x="32" y="190" width="48" height="18" rx="3" fill="#ffa657" fill-opacity="0.9"/>
+<text x="56" y="203" fill="#0d1117" font-size="10.5" text-anchor="middle">경고</text>
+<text x="90" y="203" fill="#c9d1d9" font-size="11.5" text-anchor="start">같은 SSID·밴드, 다른 제조사</text>
+<rect x="32" y="216" width="48" height="18" rx="3" fill="#79c0ff" fill-opacity="0.9"/>
+<text x="56" y="229" fill="#0d1117" font-size="10.5" text-anchor="middle">참고</text>
+<text x="90" y="229" fill="#c9d1d9" font-size="11.5" text-anchor="start">같은 제조사, 비컨 지문 다름</text>
+<rect x="32" y="242" width="48" height="18" rx="3" fill="#79c0ff" fill-opacity="0.9"/>
+<text x="56" y="255" fill="#0d1117" font-size="10.5" text-anchor="middle">참고</text>
+<text x="90" y="255" fill="#c9d1d9" font-size="11.5" text-anchor="start">WPA3 전환 모드</text>
+<rect x="32" y="268" width="48" height="18" rx="3" fill="#79c0ff" fill-opacity="0.9"/>
+<text x="56" y="281" fill="#0d1117" font-size="10.5" text-anchor="middle">참고</text>
+<text x="90" y="281" fill="#c9d1d9" font-size="11.5" text-anchor="start">WPS 켜짐</text>
+<rect x="32" y="294" width="48" height="18" rx="3" fill="#79c0ff" fill-opacity="0.9"/>
+<text x="56" y="307" fill="#0d1117" font-size="10.5" text-anchor="middle">참고</text>
+<text x="90" y="307" fill="#c9d1d9" font-size="11.5" text-anchor="start">개방형(암호화 없음)</text>
+<rect x="392" y="48" width="348" height="330" rx="6" fill="#161b22" stroke="#27c93f" stroke-width="1.5"/>
+<text x="566" y="70" fill="#27c93f" font-size="13" text-anchor="middle">내 단말 · 설정을 보고 판단</text>
+<rect x="404" y="86" width="48" height="18" rx="3" fill="#ffa657" fill-opacity="0.9"/>
+<text x="428" y="99" fill="#0d1117" font-size="10.5" text-anchor="middle">경고</text>
+<text x="462" y="99" fill="#c9d1d9" font-size="11.5" text-anchor="start">사용자가 설치한 인증기관(CA)</text>
+<rect x="404" y="112" width="48" height="18" rx="3" fill="#ffa657" fill-opacity="0.9"/>
+<text x="428" y="125" fill="#0d1117" font-size="10.5" text-anchor="middle">경고</text>
+<text x="462" y="125" fill="#c9d1d9" font-size="11.5" text-anchor="start">네트워크가 프록시 지정</text>
+<rect x="404" y="138" width="48" height="18" rx="3" fill="#ffa657" fill-opacity="0.9"/>
+<text x="428" y="151" fill="#0d1117" font-size="10.5" text-anchor="middle">경고</text>
+<text x="462" y="151" fill="#c9d1d9" font-size="11.5" text-anchor="start">DNS 평문</text>
+<rect x="404" y="164" width="48" height="18" rx="3" fill="#ffa657" fill-opacity="0.9"/>
+<text x="428" y="177" fill="#0d1117" font-size="10.5" text-anchor="middle">경고</text>
+<text x="462" y="177" fill="#c9d1d9" font-size="11.5" text-anchor="start">화면 잠금 없음</text>
+<rect x="404" y="190" width="48" height="18" rx="3" fill="#ffa657" fill-opacity="0.9"/>
+<text x="428" y="203" fill="#0d1117" font-size="10.5" text-anchor="middle">경고</text>
+<text x="462" y="203" fill="#c9d1d9" font-size="11.5" text-anchor="start">무선 디버깅 켜짐</text>
+<rect x="404" y="216" width="48" height="18" rx="3" fill="#79c0ff" fill-opacity="0.9"/>
+<text x="428" y="229" fill="#0d1117" font-size="10.5" text-anchor="middle">참고</text>
+<text x="462" y="229" fill="#c9d1d9" font-size="11.5" text-anchor="start">DNS가 망 밖 리졸버로</text>
+<rect x="404" y="242" width="48" height="18" rx="3" fill="#79c0ff" fill-opacity="0.9"/>
+<text x="428" y="255" fill="#0d1117" font-size="10.5" text-anchor="middle">참고</text>
+<text x="462" y="255" fill="#c9d1d9" font-size="11.5" text-anchor="start">DNS 기회적 암호화</text>
+<rect x="404" y="268" width="48" height="18" rx="3" fill="#79c0ff" fill-opacity="0.9"/>
+<text x="428" y="281" fill="#0d1117" font-size="10.5" text-anchor="middle">참고</text>
+<text x="462" y="281" fill="#c9d1d9" font-size="11.5" text-anchor="start">VPN 사용 중</text>
+<rect x="404" y="294" width="48" height="18" rx="3" fill="#79c0ff" fill-opacity="0.9"/>
+<text x="428" y="307" fill="#0d1117" font-size="10.5" text-anchor="middle">참고</text>
+<text x="462" y="307" fill="#c9d1d9" font-size="11.5" text-anchor="start">로그인 필요(종속 포털)</text>
+<rect x="404" y="320" width="48" height="18" rx="3" fill="#79c0ff" fill-opacity="0.9"/>
+<text x="428" y="333" fill="#0d1117" font-size="10.5" text-anchor="middle">참고</text>
+<text x="462" y="333" fill="#c9d1d9" font-size="11.5" text-anchor="start">만료된 사용자 CA</text>
+<rect x="404" y="346" width="48" height="18" rx="3" fill="#79c0ff" fill-opacity="0.9"/>
+<text x="428" y="359" fill="#0d1117" font-size="10.5" text-anchor="middle">참고</text>
+<text x="462" y="359" fill="#c9d1d9" font-size="11.5" text-anchor="start">USB 디버깅 켜짐</text>
+<rect x="20" y="392" width="720" height="56" rx="6" fill="#161b22" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="380" y="414" fill="#c9d1d9" font-size="12" text-anchor="middle">보고서: "AP N대 점검 — 심각 a, 경고 b, 참고 c"</text>
+<text x="380" y="434" fill="#8b949e" font-size="11" text-anchor="middle">심각은 하나씩 전부, 경고는 종류별로 묶어 해당 AP 나열, 참고는 개수만</text>
+<text x="744" y="462" fill="#484f58" font-size="11" text-anchor="end">Sandbox Notes</text>
+</svg>

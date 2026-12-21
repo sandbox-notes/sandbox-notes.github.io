@@ -152,6 +152,8 @@ While FT or PMK caching is working on an 802.1X network, there is no EAP exchang
 - [ ] Do 802.1X client profiles specify the CA and server domain?
 - [ ] On a walk, do any **unknown BSSIDs** show up with your SSID? The cloned-SSID warning in the Airlens security tab is a starting point.
 
+> **Check it with Airlens.** The settings in this post show up as concrete checks in [the Airlens report security checks](/en/posts/airlens-security-report/): downgrade, PMF and transition mode on nearby APs, plus certificate and DNS state on this device, on one page.
+
 ## Wrapping up
 
 Every mechanism that makes roaming fast amounts to **authenticating once and having several APs trust the result**. That moves the security centre of gravity from "how strong is the authentication" to **"how many copies of the key exist, where, and who can ask for them"**. Add the fact that clients trust a louder AP with the same name, and you get this post's countermeasures: PMF to stop forced moves, SAE to stop offline guessing, a narrow key distribution channel, and up-to-date patches.
