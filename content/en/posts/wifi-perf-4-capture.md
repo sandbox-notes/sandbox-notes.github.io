@@ -147,6 +147,10 @@ The four posts in one line each:
 3. [Latency and airtime](/en/posts/wifi-perf-3-latency-airtime/): measure latency under load and find where the line gets long.
 4. Diagnosing from captures (this post): read MCS, retries, aggregation and airtime from frames.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - radiotap header definitions (radiotap.org)

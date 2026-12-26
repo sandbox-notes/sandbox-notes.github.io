@@ -128,6 +128,10 @@ MLO setup is "once, on one link", but that once settles **per-link acceptance**,
 
 The next post covers what happens on top of those bundled links: **which link traffic goes on, and how links are switched off and changed**, including the cost of EMLSR switching in numbers.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - IEEE 802.11be-2024 (ML setup, Per-STA Profile, MLO KDEs, MLD-address-based AAD/nonce, duplicate filtering of group-addressed frames)

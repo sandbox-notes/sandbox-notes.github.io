@@ -131,13 +131,15 @@ ieee8021x=1
 - [ ] 192비트 모드라면 서버·단말 인증서의 키 종류·길이와 TLS 암호 모음이 요건에 맞는가
 - [ ] RADIUS에 Message-Authenticator 필수, RadSec 또는 보호된 경로, AP별 고유 공유 비밀
 
-> **Airlens로 바로 점검하기.** 이 글에서 다룬 설정은 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에서 실제 점검 항목으로 나온다. 주변 AP의 다운그레이드·PMF·전환 모드와 내 단말의 인증서·DNS 상태를 한 장에 모아 보여 준다.
-
 ## 마치며
 
 Enhanced Open은 "비밀번호 없는 망에도 최소한 개인별 암호화"를, WPA3-Enterprise는 "회사망에 PMF와 더 강한 암호 선택지"를 준다. 둘 다 같은 한계를 기억해야 한다. **OWE는 상대를 확인하지 않고, Enterprise는 단말이 서버를 확인할 때만 안전하다.** 그리고 무선 뒤쪽의 RADIUS 구간도 같은 망의 일부다.
 
 마지막 편은 지금까지 본 WPA3의 각 부분을 **캡처로 확인하고, 연결이 안 될 때 원인을 좁히는 법**이다.
+
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
 
 ### 참고자료
 

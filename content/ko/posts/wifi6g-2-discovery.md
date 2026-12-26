@@ -132,6 +132,10 @@ RNR은 **비콘 안의 정보**다. 비콘은 기본적으로 보호되지 않�
 
 다음 편은 6 GHz의 가장 큰 제약인 **송신 전력**이다. 실내 저전력(LPI), 표준 전력(SP)과 AFC, 초저전력(VLP), 그리고 "넓은 채널일수록 오히려 멀리 간다"는 6 GHz만의 계산을 본다.
 
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
+
 ### 참고자료
 
 - IEEE 802.11ax-2021 (6 GHz 발견, RNR, Short SSID, probe 제한, unsolicited Probe Response)

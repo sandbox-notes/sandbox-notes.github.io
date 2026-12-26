@@ -121,6 +121,10 @@ The four posts in one line each:
 3. [Traffic and link management](/en/posts/wifi7-mlo-3-traffic/): TTLM is the fence, the scheduler chooses, EMLSR pays a switching cost.
 4. Measurement, debugging and security (this post): capture every link and tie them by MLD. PMF and beacon protection guard all links.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - IEEE 802.11be-2024 (MLO overall, MLD-address-based encryption, group frame handling, ML-related elements in beacons)

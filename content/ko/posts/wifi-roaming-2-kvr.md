@@ -176,6 +176,10 @@ k는 **어디를 볼지**, v는 **어디로 갈지**, r은 **얼마나 빨리 �
 
 다음 편에서는 단말 쪽을 본다. 안드로이드·iOS·Windows가 실제로 어떤 기준으로 로밍을 시작하는지, 그리고 로밍 시간을 직접 재는 방법이다.
 
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
+
 ### 참고자료
 
 - IEEE Std 802.11-2020: Neighbor Report / RM Enabled Capabilities / Mobility Domain / Fast BSS Transition 요소, WNM BSS Transition Management 프레임, 13장 Fast BSS transition

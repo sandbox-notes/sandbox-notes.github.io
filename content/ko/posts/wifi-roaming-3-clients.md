@@ -137,6 +137,10 @@ Airlens는 안드로이드가 알려 주는 supplicant 상태 변화로 로밍�
 
 다음 편에서는 이 기준들을 바탕으로 **로밍이 잘 되는 셀 설계**를 다룬다. 셀 겹침, 출력, 채널 계획, 그리고 메시에서 생기는 함정이다.
 
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
+
 ### 참고자료
 
 - Apple Platform Deployment, "Wi-Fi roaming support in Apple devices" (support.apple.com/guide/deployment/dep98f116c0f)

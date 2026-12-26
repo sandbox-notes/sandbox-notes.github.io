@@ -118,13 +118,15 @@ In 802.1X networks, fake APs are stopped by server certificate validation. A cli
 - [ ] Is there a procedure for changing the posted password when the SAE-PK key is rotated?
 - [ ] When walking the site, do you see **BSSIDs advertising only PSK** for your SSID (a sign of downgrade attempts)?
 
-> **Check it with Airlens.** The settings in this post show up as concrete checks in [the Airlens report security checks](/en/posts/airlens-security-report/): downgrade, PMF and transition mode on nearby APs, plus certificate and DNS state on this device, on one page.
-
 ## Wrapping up
 
 SAE is solid, but it can't protect the whole network alone. Transition mode leaves the gap that clients don't remember "this network is WPA3", and shared-password networks leave the gap that "knowing the password = qualifying as the AP". The first is closed with **Transition Disable and network separation**, the second with **SAE-PK**.
 
 The next post covers the two things outside Personal: **Enhanced Open (OWE)**, which encrypts password-less public networks, and **WPA3-Enterprise (including 192-bit mode)**.
+
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
 
 ### References
 

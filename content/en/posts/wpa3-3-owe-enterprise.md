@@ -131,13 +131,15 @@ However well the radio side is locked down, a weak link between the AP and the R
 - [ ] In 192-bit mode, do server and client certificate key types/sizes and TLS cipher suites meet the requirements?
 - [ ] RADIUS: Message-Authenticator required, RadSec or a protected path, unique shared secret per AP
 
-> **Check it with Airlens.** The settings in this post show up as concrete checks in [the Airlens report security checks](/en/posts/airlens-security-report/): downgrade, PMF and transition mode on nearby APs, plus certificate and DNS state on this device, on one page.
-
 ## Wrapping up
 
 Enhanced Open gives "at least per-user encryption on password-less networks", and WPA3-Enterprise gives "PMF and stronger cipher options on corporate networks". Both come with limits to remember: **OWE doesn't verify the other side, and Enterprise is only safe when the client verifies the server.** And the RADIUS leg behind the radio is part of the same network.
 
 The last post is about **checking each part of WPA3 covered so far in captures, and narrowing down the cause when a connection fails**.
+
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
 
 ### References
 

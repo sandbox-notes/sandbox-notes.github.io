@@ -132,6 +132,10 @@ The mechanism that reduces this is **beacon protection** (a MIC on beacons using
 
 Next is the biggest constraint on 6 GHz: **transmit power**. Low-power indoor (LPI), standard power (SP) with AFC, very low power (VLP), and the 6 GHz-specific math where wider channels actually go further.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - IEEE 802.11ax-2021 (6 GHz discovery, RNR, Short SSID, probe restrictions, unsolicited Probe Response)

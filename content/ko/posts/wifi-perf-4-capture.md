@@ -147,6 +147,10 @@ tshark -r perf.pcapng -Y "wlan_radio.duration" \
 3. [지연과 공중 시간](/ko/posts/wifi-perf-3-latency-airtime/): 부하 중 지연을 재고, 줄이 어디서 길어지는지 찾는다.
 4. 캡처로 진단(이 글): MCS·재전송·집적·공중 시간을 프레임에서 읽는다.
 
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
+
 ### 참고자료
 
 - radiotap 헤더 정의(radiotap.org)

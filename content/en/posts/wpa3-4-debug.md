@@ -133,8 +133,6 @@ The figures in this series come from standards and public material. Measuring on
 - [ ] For Wi-Fi 7 APs: AKM 24, GCMP-256, beacon protection
 - [ ] Have you checked beacon RSNE/RSNXE, SAE status codes and Association RSNE in a capture at least once? (Part 4)
 
-> **Check it with Airlens.** The settings in this post show up as concrete checks in [the Airlens report security checks](/en/posts/airlens-security-report/): downgrade, PMF and transition mode on nearby APs, plus certificate and DNS state on this device, on one page.
-
 ## Wrapping up
 
 WPA3 is one name with many parts: SAE for Personal, Transition Disable and SAE-PK guarding around it, OWE for open networks, PMF and 192-bit mode for corporate networks. When a connection fails, the job is finding **where in those parts the two sides' expectations diverged**, and the order is always the same: the beacon's advertisement → SAE status codes → the AKM in the association request → the 4-way handshake.
@@ -145,6 +143,10 @@ The four posts in one line each:
 2. [Transition mode](/en/posts/wpa3-2-transition/): mixed networks get dragged down. Transition Disable and SAE-PK stop it.
 3. [OWE and Enterprise](/en/posts/wpa3-3-owe-enterprise/): OWE stops only eavesdropping; Enterprise is only as good as certificate validation.
 4. Capture and diagnosis (this post): find the mismatch in the order advertisement → SAE → association → 4-way.
+
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
 
 ### References
 

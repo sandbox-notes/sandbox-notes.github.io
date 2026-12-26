@@ -143,6 +143,10 @@ SAE lets both sides prove they know the password **without putting anything deri
 
 The remaining gaps are not in SAE itself but **around** it: transition mode, which accepts WPA2 and WPA3 together, and the problem of anyone who knows the password posing as the real AP. The next post covers both: downgrades in transition mode, and the Transition Disable and SAE-PK mechanisms that stop them.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - IEEE 802.11-2020 (SAE, H2E, Rejected Groups, status codes 76/77/126, RSNXE, BSS membership selectors)

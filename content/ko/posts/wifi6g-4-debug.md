@@ -165,6 +165,10 @@ wlan.fc.type_subtype == 0x000d                      # Action (FILS Discovery 포
 3. [전력과 AFC](/ko/posts/wifi6g-3-power-afc/): 한도가 MHz당이라 넓은 채널이 손해가 아니고, 셀은 작다.
 4. 캡처와 진단(이 글): 안 보임 → 안 붙음 → 끊김 순서로 본다.
 
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
+
 ### 참고자료
 
 - IEEE 802.11ax-2021 (6 GHz Operation Information, HE 6 GHz Band Capabilities, RNR, Transmit Power Envelope)

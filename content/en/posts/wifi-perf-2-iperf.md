@@ -113,6 +113,10 @@ Wi-Fi performance becomes a comparable number only when you measure **against a 
 
 Yet even with good throughput, video calls can stutter and games can spike. The next post is about **latency** rather than throughput, plus airtime and channel congestion.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - iperf3 documentation and release notes (ESnet): `-O`, `-P`, `--bidir`, multithreading (3.16)

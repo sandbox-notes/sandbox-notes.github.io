@@ -119,6 +119,10 @@ MLO의 트래픽 흐름은 세 층으로 보면 정리된다. **TTLM이 울타�
 
 마지막 편은 이 모든 걸 **눈으로 확인하는 법**이다. 링크 여러 개를 동시에 캡처하고, MLD 주소로 엮고, 흔한 장애를 증상에서 원인으로 좁혀 가는 과정과 보안 점검을 묶는다.
 
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
+
 ### 참고자료
 
 - IEEE 802.11be-2024 (TID-to-Link Mapping, EMLSR/EMLMR 동작과 Padding/Transition Delay, Multi-Link Traffic Indication, critical update, ML reconfiguration)

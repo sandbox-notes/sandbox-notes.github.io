@@ -152,8 +152,6 @@ While FT or PMK caching is working on an 802.1X network, there is no EAP exchang
 - [ ] Do 802.1X client profiles specify the CA and server domain?
 - [ ] On a walk, do any **unknown BSSIDs** show up with your SSID? The cloned-SSID warning in the Airlens security tab is a starting point.
 
-> **Check it with Airlens.** The settings in this post show up as concrete checks in [the Airlens report security checks](/en/posts/airlens-security-report/): downgrade, PMF and transition mode on nearby APs, plus certificate and DNS state on this device, on one page.
-
 ## Wrapping up
 
 Every mechanism that makes roaming fast amounts to **authenticating once and having several APs trust the result**. That moves the security centre of gravity from "how strong is the authentication" to **"how many copies of the key exist, where, and who can ask for them"**. Add the fact that clients trust a louder AP with the same name, and you get this post's countermeasures: PMF to stop forced moves, SAE to stop offline guessing, a narrow key distribution channel, and up-to-date patches.
@@ -165,6 +163,10 @@ That wraps up the "Wi-Fi Roaming" series. One line per part:
 3. [Clients](/en/posts/wifi-roaming-3-clients/): iPhone, Mac, Android and Windows use different thresholds, and are measured differently.
 4. [Cell design](/en/posts/wifi-roaming-4-cell-design/): second-strongest AP at −67 dBm or better, power matched to the client.
 5. Security (this post): faster roaming spreads keys. Manage how far they spread.
+
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
 
 ### References
 

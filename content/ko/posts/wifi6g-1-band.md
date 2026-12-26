@@ -139,6 +139,10 @@ ieee80211w=2
 
 그런데 59개 채널 중 어디에 AP가 있는지 단말은 어떻게 알까. 다음 편은 6 GHz의 **발견** 문제, 2.4/5 GHz 비콘의 RNR과 20 ms마다 나가는 FILS Discovery, 제한된 probe, 그리고 6 GHz에서 WPA2가 금지된 보안 요구를 다룬다.
 
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
+
 ### 참고자료
 
 - IEEE 802.11ax-2021 (6 GHz 채널 번호, PSC, HE 6 GHz Band Capabilities, 6 GHz Operation Information)

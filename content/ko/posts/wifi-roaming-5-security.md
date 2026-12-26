@@ -152,8 +152,6 @@ WPA3로 옮기는 중인 망은 보통 PSK와 SAE를 함께 받는다. FT까지 
 - [ ] 802.1X 단말 프로필에 CA와 서버 도메인이 지정됐는가
 - [ ] 걸으면서 같은 SSID의 **모르는 BSSID**가 보이지 않는가. Airlens 보안 탭의 복제 SSID 경고가 출발점이다
 
-> **Airlens로 바로 점검하기.** 이 글에서 다룬 설정은 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에서 실제 점검 항목으로 나온다. 주변 AP의 다운그레이드·PMF·전환 모드와 내 단말의 인증서·DNS 상태를 한 장에 모아 보여 준다.
-
 ## 마치며
 
 로밍을 빠르게 만드는 모든 장치는 **인증을 한 번만 하고 그 결과를 여러 AP가 믿게 하는 것**이다. 그래서 보안의 무게중심이 "인증의 강도"에서 **"키가 어디에 몇 부 있고, 누가 그 키를 달라고 할 수 있나"**로 옮겨 간다. 거기에 단말은 같은 이름의 센 AP를 믿고 옮긴다는 사실을 더하면 이번 글의 대책이 나온다. PMF로 강제 이동을 막고, SAE로 오프라인 대입을 막고, 키 배포 채널을 좁히고, 패치를 유지한다.
@@ -165,6 +163,10 @@ WPA3로 옮기는 중인 망은 보통 PSK와 SAE를 함께 받는다. FT까지 
 3. [단말별 로밍](/ko/posts/wifi-roaming-3-clients/): iPhone, Mac, Android, Windows는 기준이 다르고, 측정법도 다르다.
 4. [셀 설계](/ko/posts/wifi-roaming-4-cell-design/): 두 번째 AP가 -67 dBm 이상, 출력은 단말에 맞춰.
 5. 보안(이 글): 빨라진 만큼 키가 퍼진다. 퍼진 범위를 관리한다.
+
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
 
 ### 참고자료
 

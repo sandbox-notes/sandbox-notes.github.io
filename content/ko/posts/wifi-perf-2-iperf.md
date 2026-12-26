@@ -113,6 +113,10 @@ iperf3 -c S -t 30 -O 3 -R -J > dl.json
 
 그런데 처리량이 잘 나와도 화상회의가 끊기고 게임이 튈 때가 있다. 다음 편은 처리량이 아니라 **지연**, 그리고 공중 시간(airtime)과 채널 혼잡을 다룬다.
 
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
+
 ### 참고자료
 
 - iperf3 문서와 릴리스 노트(ESnet) — `-O`, `-P`, `--bidir`, 멀티스레드(3.16)

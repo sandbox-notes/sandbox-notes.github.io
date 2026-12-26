@@ -146,6 +146,10 @@ On the numbers in a spec sheet, Wi-Fi 8 looks almost the same as Wi-Fi 7. In pra
 
 The next installment will take MAPC, touched on only briefly here, and look at it more deeply alongside the EasyMesh architecture.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - [Samsung Research: IEEE 802.11bn (UHR, Wi-Fi 8)](https://research.samsung.com/blog/IEEE-802-11bn-Ultra-High-Reliability-UHR-Wi-Fi-8): PAR targets, ELR, DRU, P-EDCA, LLI, NPCA, DSO, SMD, DPS, P2P

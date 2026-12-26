@@ -118,6 +118,10 @@ AFC는 **AP가 보고하는 위치를 믿는** 구조다.
 
 마지막 편은 이 모든 걸 **현장에서 확인하는 법**이다. 6 GHz 캡처 준비, "6 GHz가 안 보인다·안 붙는다·금방 끊긴다" 증상별 진단, 그리고 연재 종합 점검표를 다룬다.
 
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
+
 ### 참고자료
 
 - 미국 FCC 6 GHz 보고서 및 명령(FCC 20-51), 47 CFR Part 15 Subpart E, VLP 관련 후속 명령(2023)

@@ -124,6 +124,10 @@ With 802.11bf, Wi-Fi became a sensor network as well as a communication network.
 
 The next new-specs installment covers **802.11bn (UHR)**, the basis of Wi-Fi 8.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - [IEEE Std 802.11bf-2025 (standard document PDF)](https://people.freebsd.org/~adrian/net80211/80211bf-2025.pdf): approval and publication dates

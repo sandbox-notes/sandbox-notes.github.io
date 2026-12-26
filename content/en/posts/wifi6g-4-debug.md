@@ -165,6 +165,10 @@ The four posts in one line each:
 3. [Power and AFC](/en/posts/wifi6g-3-power-afc/): limits are per MHz, so wide channels aren't penalised, and cells are small.
 4. Capture and troubleshooting (this post): check invisible → won't connect → drops, in that order.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - IEEE 802.11ax-2021 (6 GHz Operation Information, HE 6 GHz Band Capabilities, RNR, Transmit Power Envelope)

@@ -118,6 +118,10 @@ KRACK showed that a faithful implementation of the standard can still be unsafe.
 
 The next installment covers **Dragonblood**, the attack on WPA3's SAE. It is the story of WPA3, built to fix WPA2's weaknesses, being broken by side-channel and downgrade attacks within a year of launch.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - [KRACK Attacks official site](https://www.krackattacks.com/): paper, demo videos, FAQ

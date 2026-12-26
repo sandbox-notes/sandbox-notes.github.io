@@ -119,6 +119,10 @@ MLO traffic flow is easiest to read in three layers: **TTLM builds the fence**, 
 
 The last post is about **seeing all this for yourself**: capturing several links at once, tying them together by MLD address, narrowing common faults from symptom to cause, plus a security review.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - IEEE 802.11be-2024 (TID-to-Link Mapping, EMLSR/EMLMR operation and Padding/Transition Delay, Multi-Link Traffic Indication, critical update, ML reconfiguration)

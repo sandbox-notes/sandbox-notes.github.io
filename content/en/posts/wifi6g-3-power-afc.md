@@ -118,6 +118,10 @@ Two things sit at the core of 6 GHz power rules. Limits are **per MHz**, so wide
 
 The last post is about **checking all this in the field**: preparing to capture 6 GHz, diagnosing "6 GHz doesn't show / won't connect / drops quickly" by symptom, and a checklist for the whole series.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - US FCC 6 GHz Report and Order (FCC 20-51), 47 CFR Part 15 Subpart E, and the follow-up order on VLP (2023)

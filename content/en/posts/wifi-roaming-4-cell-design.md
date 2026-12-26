@@ -119,6 +119,10 @@ The client makes the roaming decision, but **cell design supplies what it decide
 
 The next and final part covers security during roaming: what gaps fast transition and PMK caching open for an attacker, FT-related vulnerabilities, and the defences.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - Apple Platform Deployment, "Wi-Fi roaming support in Apple devices" (triggers and candidate rules)

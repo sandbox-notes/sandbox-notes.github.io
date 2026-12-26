@@ -139,6 +139,10 @@ Mixing up `channel` (the primary 20 MHz) and `he_oper_centr_freq_seg0_idx` (the 
 
 But how does a client know which of 59 channels has an AP? The next post covers **discovery** on 6 GHz: RNR in 2.4/5 GHz beacons, FILS Discovery every 20 ms, restricted probing, and the security requirements that ban WPA2 on 6 GHz.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - IEEE 802.11ax-2021 (6 GHz channel numbering, PSC, HE 6 GHz Band Capabilities, 6 GHz Operation Information)

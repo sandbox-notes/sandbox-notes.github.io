@@ -121,6 +121,10 @@ MLO는 공중에서 보면 링크 셋이고, 위에서 보면 연결 하나다. 
 3. [트래픽과 링크 관리](/ko/posts/wifi7-mlo-3-traffic/): TTLM이 울타리, 스케줄러가 선택, EMLSR은 전환 비용.
 4. 측정·디버깅·보안(이 글): 링크마다 캡처하고 MLD로 엮는다. PMF와 비콘 보호가 링크 전체를 지킨다.
 
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
+
 ### 참고자료
 
 - IEEE 802.11be-2024 (MLO 전반, MLD 주소 기반 암호화, 그룹 프레임 처리, 비콘의 ML 관련 요소)

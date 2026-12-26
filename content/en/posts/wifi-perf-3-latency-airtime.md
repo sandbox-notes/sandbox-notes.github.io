@@ -133,6 +133,10 @@ Throughput is about how fully you fill the air; latency is about **how long the 
 
 The last post shows how to see all this **frame by frame**: reading MCS, retries and aggregation from radiotap in captures, a symptom table for performance problems, and a checklist for the whole series.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - IEEE 802.11-2020 (EDCA/WMM, BSS Load element, power save, TWT)

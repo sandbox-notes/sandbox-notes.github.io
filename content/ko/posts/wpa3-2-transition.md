@@ -118,13 +118,15 @@ transition_disable=0x02      # 이 SSID는 SAE-PK로만
 - [ ] SAE-PK 키 교체 시 게시된 비밀번호를 함께 바꾸는 절차가 있는가
 - [ ] 걸으면서 같은 SSID의 **PSK만 광고하는 BSSID**가 보이지 않는가(다운그레이드 시도의 흔적)
 
-> **Airlens로 바로 점검하기.** 이 글에서 다룬 설정은 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에서 실제 점검 항목으로 나온다. 주변 AP의 다운그레이드·PMF·전환 모드와 내 단말의 인증서·DNS 상태를 한 장에 모아 보여 준다.
-
 ## 마치며
 
 SAE는 튼튼하지만 혼자서는 망 전체를 지키지 못한다. 전환 모드는 단말이 "이 망은 WPA3"라고 기억하지 못하는 틈을 남기고, 비밀번호 공유 망은 "비밀번호를 아는 사람 = AP 자격"이라는 틈을 남긴다. 앞의 틈은 **Transition Disable과 망 분리**로, 뒤의 틈은 **SAE-PK**로 닫는다.
 
 다음 편은 Personal 바깥의 두 가지, 비밀번호 없는 공공망을 암호화하는 **Enhanced Open(OWE)**과 **WPA3-Enterprise(192비트 모드 포함)**를 다룬다.
+
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
 
 ### 참고자료
 

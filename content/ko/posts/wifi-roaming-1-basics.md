@@ -114,6 +114,10 @@ Airlens로 로밍을 기록하면서 안드로이드에서 겪은 함정 두 가
 
 다음 편에서는 이 판단을 돕는 세 표준, **802.11k·v·r**을 다룬다. 비콘에 어떤 요소로 실리는지, 프레임과 상태 코드까지 본다.
 
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
+
 ### 참고자료
 
 - IEEE Std 802.11-2020 (11.3 STA authentication and association, 12.7 Keys and key distribution)

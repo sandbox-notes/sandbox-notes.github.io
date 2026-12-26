@@ -133,8 +133,6 @@ network={
 - [ ] Wi-Fi 7 AP라면 AKM 24, GCMP-256, 비콘 보호
 - [ ] 캡처로 비콘 RSNE·RSNXE, SAE 상태 코드, Association RSNE를 한 번씩 확인했는가(4편)
 
-> **Airlens로 바로 점검하기.** 이 글에서 다룬 설정은 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에서 실제 점검 항목으로 나온다. 주변 AP의 다운그레이드·PMF·전환 모드와 내 단말의 인증서·DNS 상태를 한 장에 모아 보여 준다.
-
 ## 마치며
 
 WPA3는 이름 하나지만 속은 여러 부품이다. Personal의 SAE, 그 주변을 지키는 Transition Disable과 SAE-PK, 개방망의 OWE, 회사망의 PMF와 192비트 모드. 연결이 안 될 때는 이 부품 중 **어디서 양쪽 기대가 어긋났는지**를 찾는 일이고, 순서는 늘 같다. 비콘의 광고 → SAE 상태 코드 → 연결 요청의 AKM → 4-way handshake.
@@ -145,6 +143,10 @@ WPA3는 이름 하나지만 속은 여러 부품이다. Personal의 SAE, 그 주
 2. [전환 모드](/ko/posts/wpa3-2-transition/): 섞인 망은 끌려 내려간다. Transition Disable과 SAE-PK로 막는다.
 3. [OWE와 Enterprise](/ko/posts/wpa3-3-owe-enterprise/): OWE는 엿듣기만 막고, Enterprise는 인증서 검증이 전부다.
 4. 캡처와 진단(이 글): 광고 → SAE → 연결 → 4-way 순으로 어긋난 곳을 찾는다.
+
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
 
 ### 참고자료
 

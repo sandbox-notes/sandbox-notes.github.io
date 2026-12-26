@@ -137,6 +137,10 @@ The first question with a roaming problem is not "what did the AP do wrong" but 
 
 Next part builds on these rules to cover **cell design for good roaming**: overlap, transmit power, channel planning, and the traps in mesh systems.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - Apple Platform Deployment, "Wi-Fi roaming support in Apple devices" (support.apple.com/guide/deployment/dep98f116c0f)

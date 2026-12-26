@@ -114,6 +114,10 @@ Roaming looks like "the AP hands the client over", but in reality **the client d
 
 Next part: the three standards that help it decide, **802.11k, v and r** - which elements carry them in the beacon, and their frames and status codes.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - IEEE Std 802.11-2020 (11.3 STA authentication and association; 12.7 Keys and key distribution)

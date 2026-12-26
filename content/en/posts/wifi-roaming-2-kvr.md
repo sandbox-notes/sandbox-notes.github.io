@@ -176,6 +176,10 @@ k helps with **where to look**, v with **where to go**, r with **how fast to get
 
 Next part looks at the client side: what actually makes Android, iOS and Windows start a roam, and how to measure roaming time yourself.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - IEEE Std 802.11-2020: Neighbor Report, RM Enabled Capabilities, Mobility Domain and Fast BSS Transition elements; WNM BSS Transition Management frames; clause 13, Fast BSS transition

@@ -128,6 +128,10 @@ MLO 연결은 "한 링크에서 한 번"이지만, 그 한 번 안에 **링크�
 
 다음 편은 이렇게 묶은 링크들 위에서 **트래픽을 어느 링크로 보낼지, 링크를 어떻게 끄고 바꾸는지**를 다룬다. EMLSR의 전환 비용도 거기서 숫자로 본다.
 
+> **직접 1분 점검 — Airlens.** 이 글에서 다룬 Wi-Fi 설정이 지금 쓰는 네트워크와 주변 AP, 내 단말(인증서·DNS)에 어떻게 돼 있는지 한 장에 모아 확인할 수 있다. 무엇을 왜 보는지는 [Airlens 보고서의 보안 점검](/ko/posts/airlens-security-report/)에 정리해 두었다.
+>
+> 📱 [Google Play에서 Airlens 받기](https://play.google.com/store/apps/details?id=app.airlens) — 점검은 **무료**, 결과를 **PDF로 남겨 건네려면 Pro**(₩4,900, 한 번 결제).
+
 ### 참고자료
 
 - IEEE 802.11be-2024 (ML setup, Per-STA Profile, MLO KDE들, MLD 주소 기반 AAD/nonce, 그룹 주소 프레임 중복 제거)

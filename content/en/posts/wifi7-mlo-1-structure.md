@@ -123,6 +123,10 @@ The first step of MLO is **"how do you recognise the links of one device?"** An 
 
 And the client's radio architecture decides what MLO is worth: STR clients add throughput, EMLSR clients smooth latency. The next post covers **bundling those links in a single association**: per-link requests and keys at the MLD level.
 
+> **Check it yourself in a minute — Airlens.** See how the Wi-Fi settings in this post look on the network you are on, the APs around you, and your own device (certificates, DNS) — all on one screen. What each check means is written up in [the Airlens security checks](/en/posts/airlens-security-report/).
+>
+> 📱 [Get Airlens on Google Play](https://play.google.com/store/apps/details?id=app.airlens) — the checks are **free**; exporting the result as a **PDF to keep or hand over is Pro** (one-time, about US$3.69).
+
 ### References
 
 - IEEE 802.11be-2024 (multi-link operation, Basic Multi-Link element, MLD parameters in RNR, EMLSR/EMLMR, medium synchronization)
